@@ -2,91 +2,70 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=500&lines=Less+typing%2C+more+solving.;Built+for+Vim+%2B+Competitive+Programming." />
 </div>
 
+# CP Vim Templates
 
-# ⚡ CP Vim Templates
+> Tired of retyping the same code every time you solve a CP problem? Same.
 
-> **Too lazy to type repetitive code every time you solve a CP problem? Same.**
+A collection of C++ templates and algorithms for competitive programming, built for people who live in Vim.
 
-A collection of ready-to-use C++ templates and algorithms for Competitive Programming, designed specifically for **Vim users**.
-
-Instead of typing the same boilerplate and algorithms over and over again, just open the required file in Vim, copy what you need, and get back to solving problems.
+The idea is simple: open the file you need, copy what you want, and get back to the problem.
 
 ---
 
-## 🚀 Download & Setup
+## Setup
 
-1. Download or clone this repository.
-2. Keep it somewhere easily accessible (your primary templates folder).
-3. Open Vim and navigate directly to the template you need.
+1. Clone or download this repo.
+2. Put it somewhere easy to reach, like your main templates folder.
+3. Open the file you need from Vim.
 
-For example, if you want to use the **Sieve of Eratosthenes** to generate primes up to `N`:
+Say you need a sieve to generate all primes up to `N`:
 
 ```vim
-:YOUR_PRIMARY_FOLDER/TEMPLATES/ALGOS/GETPRIMESTILLN.CPP
+:e YOUR_FOLDER/TEMPLATES/ALGOS/GETPRIMESTILLN.CPP
 ```
 
-That's it! Copy the required code and you're good to go.
+Copy the code, paste it into your solution, done.
 
-## ⚡ The Real Time Saver — TAB
+## The real time saver: Tab
 
-If you know how to use Vim's `TAB` auto-completion, you barely need to type anything.
+If you use Vim's Tab completion, you almost never type a full path. Most files are 2-3 characters away.
 
-Most files can be accessed by typing just **2–3 characters** and letting Vim do the rest.
+## What's inside
 
-Less typing. More solving.
+- **Algorithms:** the ones you reach for all the time, ready to paste.
+- **CP snippets:** small reusable pieces for common problem patterns.
+- **Templates:** boilerplate and everyday code.
 
-## 📂 What's Inside?
+> **Heads up:** these files are meant to be opened in Vim and copied from. They aren't standalone programs, so don't try to compile them. For formatting, see `tempel.cpp`.
 
-- **Algorithms:** Frequently used algorithms ready to copy and paste.
-- **Competitive Programming:** Reusable snippets for common CP problems.
-- **Templates:** Standard boilerplate and frequently used code.
+## Input/output setup
 
-> ⚠️ **A small disclaimer:** These files are meant to be opened directly in Vim and used for copy-pasting. They are NOT standalone programs, so don't try to compile or run them individually. For proper formatting, refer to `tempel.cpp`.
+This is how I usually run things:
 
-## 📝 Input / Output Setup
+1. Create `i.txt` next to your problem's `.cpp` file and put your test input in it.
+2. Create an empty `o.txt` in the same folder.
+3. Set up your template to read from `i.txt` and write to `o.txt`.
 
-For my usual CP workflow:
+After that, every run writes its output to `o.txt`.
 
-1. Create an `i.txt` file beside your problem's `.cpp` file.
-2. Put your test input inside `i.txt`.
-3. Create an `o.txt` file in the same directory.
-4. Configure your template to redirect input from `i.txt` and output to `o.txt`.
+## Why no binary search or two pointers?
 
-Every time you run your solution, the output will be written to `o.txt`.
+I left them out on purpose. Almost every problem needs its own twist on them, and a generic template that nearly fits is worse than writing it fresh. For a typical 1200-1500 rated problem, a standard version will often do the job, so use one if it fits. I just don't want you pasting something blindly.
 
-## 🤔 Why No Binary Search & Two Pointers?
+## Contributing
 
-I have intentionally avoided including generic Binary Search and Two Pointers implementations.
+Got an algorithm or snippet that belongs here? Open an issue and we'll talk it through. Suggestions and improvements are always welcome.
 
-They're pretty standard techniques, but almost every problem requires its own variation. If you're solving a typical **1200–1500 rated problem**, feel free to use a standard implementation if it fits.
-
-I'd rather not have you blindly copy a template that doesn't quite fit the problem.
-
-## 🤝 Want to Contribute?
-
-Have a useful algorithm or snippet to add?
-
-Just **raise an issue**, and we'll discuss it!
-
-Suggestions, improvements, and contributions are always welcome.
-
-## 🔮 What's Next?
+## What's next
 
 - [ ] Graph algorithms
-- [ ] Binary Trees
-- [ ] More frequently used CP algorithms
-
-More templates coming soon!
+- [ ] Binary trees
+- [ ] More commonly used CP algorithms
 
 ---
 
-### ❤️ One Last Thing
+Thanks for reading. I typed this whole README by hand on a plane, so please appreciate it. :')
 
-Thanks for reading!
+**Happy coding, and keep grinding!**
 
-I literally typed this entire README by hand on a plane, so I hope you appreciate the effort. :')
-
-**Happy Coding & Keep Grinding!** 🚀
-
-
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=YOUR_USERNAME.YOUR_REPO)
+<!-- ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=moshtaaviral.YOUR_REPO) -->
