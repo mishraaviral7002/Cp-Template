@@ -1,0 +1,3 @@
+for(int l= 0 , r = 0 ; r < n ; r ++ ){
+    //condn
+}
